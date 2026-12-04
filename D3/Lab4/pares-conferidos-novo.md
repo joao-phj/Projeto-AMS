@@ -8,26 +8,25 @@ Mapas: mapa-do-espaco.png (componentes principais à esquerda, vizinhança à di
 
 | par | cosseno original | a vizinhança visual |
 |---|---|---|
-| (4, 9) | +0.4243 | NÃO confirma |
-| (22, 77) | +0.0317 | NÃO confirma |
-| (150, 181) | +0.3172 | NÃO confirma |
+| (144, 2) | +0.4648 | NÃO confirma |
+| (67, 162) | +0.1609 | NÃO confirma |
 
 ## As quatro perguntas do slide 53
 
 1. Os dois métodos produzem os mesmos agrupamentos?
-R:
+R: Não
 
 2. Há grupo que só aparece em um deles?
-R:
+R: Sim
 
 3. Os vizinhos visuais confirmam no cosseno original?
-R:
+R: Sim
 
 4. O que aconteceria com um vetor novo, fora do conjunto?
-R:
+R: PCA - Repetir o mapa e adicionar um novo ponto. t-SNE - Precisa recalibrar, gera um novo mapa
 
 ## O caso em que o mapa enganou (critério do slide 52)
 
 Par e o que a figura sugeria, e o que o cosseno original disse:
 
-R:
+R: A figura sugeria que estavam próximos mas o cosseno indica que não

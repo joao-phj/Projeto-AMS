@@ -27,4 +27,4 @@ R:
 
 Par e o que a figura sugeria, e o que o cosseno original disse:
 
-R: 
+R: A figura sugeria que estavam próximos mas o cosseno indica que não
