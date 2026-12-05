@@ -3,6 +3,8 @@ name: lab02-completo-ams
 services:
   banco:
     image: pgvector/pgvector:0.8.6-pg16
+    ports:
+      - "127.0.0.1:5432:5432"
     environment:
       POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
       POSTGRES_DB: projeto

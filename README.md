@@ -101,3 +101,27 @@ arquivo, o que a troca exige.
 Com `AMS_MODO_OFFLINE=1`, o cliente do modelo lê respostas gravadas em
 `data/fixtures/` em vez de chamar a API — a cota gratuita da conta não
 interrompe o trabalho. Os testes nunca tocam a rede.
+
+## Laboratório 03 — índice vetorial no PostgreSQL
+
+O banco do laboratório usa `pgvector`. Na raiz do projeto, publique a porta
+local e configure `BANCO_URL` em `infra/.env`:
+
+```env
+POSTGRES_PASSWORD=<senha>
+BANCO_URL=postgresql://postgres:<senha>@localhost:5432/projeto
+```
+
+Suba o banco e execute o SQL nesta ordem:
+
+```bash
+docker compose -f infra/docker-compose.completo.yml up -d banco
+python D4/Lab3/rodar-sql.py D4/Lab3/esqueleto-lab03/01-criar-a-tabela.sql
+python D4/Lab3/rodar-sql.py D4/Lab3/vetores/carregar.sql
+python D4/Lab3/rodar-sql.py D4/Lab3/esqueleto-lab03/02-indexar-e-buscar.sql
+python D4/Lab3/teste-lab03.py
+```
+
+Os arquivos SQL reutilizam 50 vetores de 384 dimensões no exemplo fornecido.
+O índice HNSW deve ser criado depois da carga dos dados. Vetores gerados por
+modelos diferentes não podem ser misturados na mesma tabela.
