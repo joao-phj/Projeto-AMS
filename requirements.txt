@@ -32,6 +32,9 @@ uvicorn==0.52.4
 # Configuração via .env
 python-dotenv==1.2.3
 
+# Banco PostgreSQL
+psycopg[binary]==3.2.10
+
 # Qualidade e ferramentas de desenvolvimento
 pytest==9.1.1
 ruff==0.16.4
