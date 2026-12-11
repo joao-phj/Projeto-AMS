@@ -22,18 +22,21 @@ ARQUIVO_DE_CASOS = "casos-ams-60.csv"
 # regra nova ou bem diferente. Tem que mudar o comportamento: ajustar um limite
 # em poucos décimos não conta. Abaixo está a A, como ponto de partida.
 #
-# A minha mudança:
-# R:
+# Minha mudança:
+# A variante B acrescenta uma regra preventiva de revisão: máquinas com
+# Mais de 60 meses de idade e mais de 200 horas desde a última manutenção
+# entram em inspeção, antes da decisão de seguir operando.
 
 def decidir_b(caso, estado):
     vibracao = caso["vibracao_mm_s"]
     temperatura = caso["temperatura_c"]
-
-    # >>> a sua regra nova ou alterada entra aqui <<<
-
+    
     if vibracao > 7.0 or temperatura > 78:
         return "parar_para_manutencao"
     if estado.falhas_recentes(caso["tipo_maquina"]) >= 2:
+        return "inspecionar_antes_de_operar"
+    if (caso["idade_meses"] > 60
+            and caso["horas_desde_manutencao"] > 200):
         return "inspecionar_antes_de_operar"
     return "seguir_operando"
 
