@@ -1,0 +1,51 @@
+id,caminho,trecho,criado_em
+1,brutos/oms-001.txt,"Vibracao alta na bomba principal durante a partida.",2026-01-10
+2,brutos/oms-002.txt,"Temperatura do rolamento excede o limite operacional.",2026-01-11
+3,brutos/oms-003.txt,"Pressao oscilante no sistema hidraulico.",2026-01-12
+4,brutos/oms-004.txt,"Motor apresenta corrente eletrica acima do normal.",2026-01-13
+5,brutos/oms-005.txt,"Ruido anormal no conjunto bomba motor.",2026-01-14
+6,brutos/oms-006.txt,"Fuga de oleo no selo mecanico.",2026-01-15
+7,brutos/oms-007.txt,"Compressor em regime de sobrecarga.",2026-01-16
+8,brutos/oms-008.txt,"Vazamento na junta da tubulacao.",2026-01-17
+9,brutos/oms-009.txt,"Desalinhamento observado no eixo.",2026-01-18
+10,brutos/oms-010.txt,"Correia com trincas e desgaste lateral.",2026-01-19
+11,brutos/oms-011.txt,"Eixo com folga excessiva no mancal.",2026-01-20
+12,brutos/oms-012.txt,"Sensor de torque enviando leituras instaveis.",2026-01-21
+13,brutos/oms-013.txt,"Falha recorrente no inicio do ciclo.",2026-01-22
+14,brutos/oms-014.txt,"Falha de partida no motor auxiliar.",2026-01-23
+15,brutos/oms-015.txt,"Sobreaquecimento do inversor de frequencia.",2026-01-24
+16,brutos/oms-016.txt,"Lubrificante com particulas metalicas.",2026-01-25
+17,brutos/oms-017.txt,"Nivel baixo no reservatorio hidraulico.",2026-01-26
+18,brutos/oms-018.txt,"Interrupcao inesperada da producao.",2026-01-27
+19,brutos/oms-019.txt,"Acuamento da valvula de controle.",2026-01-28
+20,brutos/oms-020.txt,"Descarga irregular no sistema pneumatico.",2026-01-29
+21,brutos/oms-021.txt,"Protecao termica atuando repetidamente.",2026-01-30
+22,brutos/oms-022.txt,"Velocidade abaixo da referencia configurada.",2026-01-31
+23,brutos/oms-023.txt,"Torque insuficiente no acionamento.",2026-02-01
+24,brutos/oms-024.txt,"Desvio de corrente entre as fases.",2026-02-02
+25,brutos/oms-025.txt,"Contato eletrico com sinal intermitente.",2026-02-03
+26,brutos/oms-026.txt,"Cabos aquecidos junto ao quadro.",2026-02-04
+27,brutos/oms-027.txt,"Disjuntores disparando sem carga aparente.",2026-02-05
+28,brutos/oms-028.txt,"Chave fim de curso nao comuta.",2026-02-06
+29,brutos/oms-029.txt,"Sensor optico sujo ou bloqueado.",2026-02-07
+30,brutos/oms-030.txt,"Controlador perde referencia durante o ciclo.",2026-02-08
+31,brutos/oms-031.txt,"Alarme de vazao baixa na linha principal.",2026-02-09
+32,brutos/oms-032.txt,"Respiro do motor obstruido.",2026-02-10
+33,brutos/oms-033.txt,"Mangueira de alta pressao com fissura.",2026-02-11
+34,brutos/oms-034.txt,"Filtro obstruido reduzindo o fluxo.",2026-02-12
+35,brutos/oms-035.txt,"Engrenagens com desgaste prematuro.",2026-02-13
+36,brutos/oms-036.txt,"Tremor detectado na estrutura de suporte.",2026-02-14
+37,brutos/oms-037.txt,"Rolamento supera a temperatura critica.",2026-02-15
+38,brutos/oms-038.txt,"Acoplamento apresenta folga angular.",2026-02-16
+39,brutos/oms-039.txt,"Vibracao em frequencia associada ao eixo.",2026-02-17
+40,brutos/oms-040.txt,"Emissao de cheiro de isolamento queimado.",2026-02-18
+41,brutos/oms-041.txt,"Painel com condensacao interna.",2026-02-19
+42,brutos/oms-042.txt,"Atuador nao atinge a posicao final.",2026-02-20
+43,brutos/oms-043.txt,"Tensao da rede fora da faixa nominal.",2026-02-21
+44,brutos/oms-044.txt,"Protetor de sobrecorrente com defeito.",2026-02-22
+45,brutos/oms-045.txt,"Transmissor de pressao com deriva.",2026-02-23
+46,brutos/oms-046.txt,"Bomba perde sucao apos minutos.",2026-02-24
+47,brutos/oms-047.txt,"Valvula antirretorno presa.",2026-02-25
+48,brutos/oms-048.txt,"Reservatorio apresenta espuma excessiva.",2026-02-26
+49,brutos/oms-049.txt,"Tremor aumenta com a carga aplicada.",2026-02-27
+50,brutos/oms-050.txt,"Equipamento apresenta desgaste anormal apos curto periodo.",2026-02-28

@@ -14,4 +14,4 @@ COPY src/ ./src/
 
 ENV PYTHONPATH=/app/src
 
-CMD ["python", "-m", "ams.exemplo"]
+CMD ["python", "-m", "uvicorn", "ams.api:app", "--host", "0.0.0.0", "--port", "8000"]
