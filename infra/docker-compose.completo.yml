@@ -1,4 +1,17 @@
-name: ams-d4
+# docker-compose.completo.yml — o serviço de modelo entra no conjunto (item 1 do slide 27).
+#
+# O banco e a API você já escreveu nos laboratórios 02 e 04, e estão aqui
+# como ficaram lá. O que este laboratório acrescenta é o serviço `modelo` —
+# e as duas variáveis que a API precisa para falar com ele. Suba, da raiz do
+# projeto:
+#   docker compose -f infra/docker-compose.completo.yml --env-file infra/.env up --build -d
+#
+# VÉSPERA: a imagem do modelo já deve estar baixada antes da aula
+# (docker pull ollama/ollama:0.33.2). O download do MODELO em si
+# (qwen2.5:3b-instruct-q4_K_M, 1,9 GB) é a tarefa do intervalo — o stack sobe
+# sem ele, e o laboratório avisa quando não encontra (D4-E3, slide 24).
+
+name: lab04-meu-projeto      # o MESMO nome dos laboratórios 02 e 04
 
 services:
   banco:
@@ -6,12 +19,23 @@ services:
     environment:
       POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
       POSTGRES_DB: projeto
-    volumes:
-      - dados_banco:/var/lib/postgresql/data
+    volumes: [dados_banco:/var/lib/postgresql/data]
     healthcheck:
       test: ["CMD-SHELL", "pg_isready -U postgres -d projeto"]
       interval: 5s
       timeout: 3s
+      retries: 12
+
+  modelo:
+    image: ollama/ollama:0.33.2
+    volumes:
+      - dados_modelo:/root/.ollama
+    ports:
+      - "127.0.0.1:11434:11434"
+    healthcheck:
+      test: ["CMD-SHELL", "ollama list"]
+      interval: 10s
+      timeout: 5s
       retries: 12
 
   api:
@@ -19,12 +43,17 @@ services:
       context: ..
       dockerfile: Dockerfile
     environment:
-      BANCO_URL: postgresql://postgres:${POSTGRES_PASSWORD}@banco/projeto
+      BANCO_URL: postgresql://postgres:${POSTGRES_PASSWORD}@banco:5432/projeto
+      MODELO_ORIGEM: local
+      MODELO_URL: http://modelo:11434/v1
     ports:
-      - "${API_PORT:-8000}:8000"
+      - "8000:8000"
     depends_on:
       banco:
+        condition: service_healthy
+      modelo:
         condition: service_healthy
 
 volumes:
   dados_banco:
+  dados_modelo:
